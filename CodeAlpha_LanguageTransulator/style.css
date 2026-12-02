@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafd;
+    color: #202124;
+}
+
+.navbar {
+    height: 70px;
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    padding: 0 7%;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #4285f4;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 65px auto;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #70757a;
+    margin-bottom: 35px;
+}
+
+.translator {
+    background: white;
+    border: 1px solid #dadce0;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.language-bar {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+select {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #dadce0;
+    border-radius: 9px;
+    background: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    padding: 8px;
+}
+
+#swapButton {
+    color: #4285f4;
+    font-size: 25px;
+}
+
+.translation-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid #dadce0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.input-panel,
+.output-panel {
+    min-height: 230px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.input-panel {
+    border-right: 1px solid #dadce0;
+}
+
+.output-panel {
+    background: #f8f9fa;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    resize: vertical;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 19px;
+    font-family: Arial, sans-serif;
+    color: #202124;
+}
+
+#outputText {
+    font-size: 19px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.panel-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #777;
+    font-size: 12px;
+}
+
+.panel-footer button {
+    color: #5f6368;
+}
+
+.translate-btn {
+    display: block;
+    background: #4285f4;
+    color: white;
+    padding: 14px 35px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 25px auto 0;
+}
+
+.translate-btn:hover {
+    background: #3367d6;
+}
+
+#status {
+    text-align: center;
+    margin-top: 15px;
+    color: #5f6368;
+}
+
+.history-section {
+    margin-top: 45px;
+}
+
+.history-section h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+#historyList {
+    color: #70757a;
+    line-height: 2;
+}
+
+.history-item {
+    background: white;
+    padding: 15px;
+    border: 1px solid #dadce0;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 650px) {
+    .container {
+        margin: 25px auto;
+    }
+
+    .translation-box {
+        grid-template-columns: 1fr;
+    }
+
+    .input-panel {
+        border-right: none;
+        border-bottom: 1px solid #dadce0;
+    }
+
+    .language-bar {
+        gap: 7px;
+    }
+
+    select {
+        min-width: 0;
+        font-size: 12px;
+    }
+
+    .subtitle {
+        display: none;
+    }
+}

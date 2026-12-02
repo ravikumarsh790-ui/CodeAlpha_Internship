@@ -1,0 +1,82 @@
+[
+  {
+    "category": "Admission",
+    "question": "How can I apply for admission?",
+    "answer": "You can apply for admission through the college admission office or official website."
+  },
+  {
+    "category": "Admission",
+    "question": "What documents are required for admission?",
+    "answer": "Commonly required documents include academic certificates, transfer certificate, ID proof and photographs. Confirm the exact list with the admission office."
+  },
+  {
+    "category": "Admission",
+    "question": "What courses are available?",
+    "answer": "The college offers undergraduate and postgraduate courses in different departments."
+  },
+  {
+    "category": "Fees",
+    "question": "How can I pay my college fees?",
+    "answer": "You can pay your college fees through the college office or official online payment portal."
+  },
+  {
+    "category": "Fees",
+    "question": "Can I pay fees online?",
+    "answer": "Please check with the college office for online fee payment availability and instructions."
+  },
+  {
+    "category": "Attendance",
+    "question": "What is the attendance requirement?",
+    "answer": "Students must meet the minimum attendance requirement specified by the college."
+  },
+  {
+    "category": "Attendance",
+    "question": "How do I apply for leave?",
+    "answer": "Submit a leave letter to your class advisor or department."
+  },
+  {
+    "category": "Examinations",
+    "question": "When are semester exams conducted?",
+    "answer": "Semester examination dates are announced through the official college timetable."
+  },
+  {
+    "category": "Examinations",
+    "question": "How can I get my exam results?",
+    "answer": "Exam results are published through the official college portal."
+  },
+  {
+    "category": "Library",
+    "question": "Where is the library?",
+    "answer": "The college library is located inside the main campus."
+  },
+  {
+    "category": "Library",
+    "question": "What are the library timings?",
+    "answer": "Please contact the library department for the current opening and closing timings."
+  },
+  {
+    "category": "Placement",
+    "question": "How can I contact the placement cell?",
+    "answer": "You can contact the placement officer through the college placement department."
+  },
+  {
+    "category": "Placement",
+    "question": "Does the college provide placement training?",
+    "answer": "Please contact the placement department for information about training programs and placement activities."
+  },
+  {
+    "category": "Transport",
+    "question": "Does the college provide transport?",
+    "answer": "Contact the college transport department for bus routes and availability."
+  },
+  {
+    "category": "Student Services",
+    "question": "How can I get my student ID card?",
+    "answer": "Contact the college office to apply for or collect your student ID card."
+  },
+  {
+    "category": "Student Services",
+    "question": "Is WiFi available on campus?",
+    "answer": "Contact the college IT department for information about campus WiFi access."
+  }
+]
